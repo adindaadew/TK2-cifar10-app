@@ -1,0 +1,17 @@
+{
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "model_type": "transfer_learning",
+  "input_size": 96,
+  "preprocessing": "mobilenet_v2_preprocess"
+}
